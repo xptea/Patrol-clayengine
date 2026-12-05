@@ -1,0 +1,15 @@
+serverAddr = "{{ .Envs.PATROL_RELAY_HOST }}"
+serverPort = 3479
+transport.protocol = "quic"
+transport.tls.enable = true
+transport.tls.trustedCaFile = "relay.crt"
+transport.tls.serverName = "patrol-relay"
+auth.tokenSource.type = "file"
+auth.tokenSource.file.path = "token"
+
+[[proxies]]
+name = "patrol"
+type = "udp"
+localIP = "127.0.0.1"
+localPort = 47100
+remotePort = 8882

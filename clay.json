@@ -1,0 +1,7 @@
+{
+  "title": "Patrol",
+  "entry": "main.ts",
+  "icon": "assets/graphics/patch.png",
+  "version": "1.6.9",
+  "network": { "httpHosts": [{ "host": "127.0.0.1", "ports": [47629, 47630] }] }
+}

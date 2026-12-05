@@ -1,0 +1,9 @@
+bindPort = 47099
+quicBindPort = 3479
+allowPorts = [{ single = 8882 }]
+maxPortsPerClient = 1
+auth.tokenSource.type = "file"
+auth.tokenSource.file.path = "token"
+transport.tls.force = true
+transport.tls.certFile = "relay.crt"
+transport.tls.keyFile = "relay.key"

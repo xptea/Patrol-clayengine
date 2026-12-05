@@ -1,0 +1,16 @@
+/.clay/
+/.agents/
+/dist/
+__pycache__/
+*.py[cod]
+*.claypkg
+node_modules/
+.aws/
+.codex/
+.env
+.env.*
+!.env.example
+token
+Thumbs.db
+Desktop.ini
+.DS_Store
